@@ -3,6 +3,7 @@
 [![MCP Registry](https://img.shields.io/badge/MCP%20Registry-ai.sitepulsar%2Fmcp-blue)](https://www.sitepulsar.ai/llms.txt)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](./LICENSE)
 [![Transport: streamable-http](https://img.shields.io/badge/transport-streamable--http-purple)](https://mcp.sitepulsar.ai/mcp)
+[![SitePulsar MCP connector](https://glama.ai/mcp/connectors/ai.sitepulsar/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/ai.sitepulsar/mcp)
 
 > Agent Experience Optimization (AEO) for AI agents — measure and improve how findable, readable, and usable any website is to AI answer engines and autonomous AI agents, directly from your MCP client.
 
